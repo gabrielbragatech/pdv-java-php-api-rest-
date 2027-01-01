@@ -52,6 +52,11 @@ public class Venda {
         itens.add(new ItemCarrinho(produto, quantidade));
     }
 
+    // tira o produto do carrinho (botao Remover item)
+    public void removerItem(int idProduto) {
+        itens.removeIf(item -> item.getProduto().getId() == idProduto);
+    }
+
     // total = soma dos subtotais
     public double getTotal() {
         double total = 0.0;
