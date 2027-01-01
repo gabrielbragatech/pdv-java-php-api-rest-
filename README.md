@@ -15,8 +15,9 @@ Fiz assim porque separa as coisas: o Java não precisa saber a senha do banco ne
 ## O que ele faz
 
 - Tela de caixa em Swing
-- Digito o ID do produto, ele busca na API e joga no carrinho (uma `JTable`)
+- Digito o ID do produto e a quantidade, ele busca na API e joga no carrinho (uma `JTable`)
 - Se eu adicionar o mesmo produto de novo, ele só soma a quantidade
+- Dá pra tirar item do carrinho: seleciono a linha e clico em "Remover item" (ou aperto Delete)
 - O total vai recalculando sozinho
 - No "Finalizar Venda" ele manda a venda pra API (que grava e baixa o estoque) e gera o `recibo.pdf`
 - No menu de cima dá pra cadastrar produto, ver a lista de produtos e abrir o relatório de vendas (produto vendido, quantidade, horário e total geral)
